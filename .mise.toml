@@ -1,0 +1,5 @@
+# Cate requires Node 20 or 22 LTS (package.json engines: ">=20 <23").
+# node-pty has no prebuilds for Node 23+ and its native build fails there.
+# Matches .nvmrc.
+[tools]
+node = "20"
